@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <style>body{background:#0a1830;margin:0}</style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NLRKB2JSF8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-NLRKB2JSF8');
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JNPercorso — Digital Product Developer</title>
+  <meta name="description" content="Digital product developer — mobile apps for iOS &amp; Android, websites &amp; landings, automation &amp; AI agents. From concept to release.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- SEO -->
+  <meta name="author"      content="Andrey Nesterenko">
+  <meta name="robots"      content="index, follow">
+  <meta name="theme-color" content="#000714">
+  <link rel="canonical"    href="https://jnpercorso-card.online">
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website">
+  <meta property="og:url"         content="https://jnpercorso-card.online">
+  <meta property="og:title"       content="JNPercorso — Digital Product Developer">
+  <meta property="og:description" content="Mobile apps, websites &amp; landings, automation &amp; AI agents — from first concept through final release. Pixel-perfect, full-cycle development.">
+  <meta property="og:image"        content="https://jnpercorso-card.online/assets/og-banner.jpg">
+  <meta property="og:image:width"  content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale"       content="en_US">
+  <meta property="og:site_name"   content="JNPercorso">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="JNPercorso — Digital Product Developer">
+  <meta name="twitter:description" content="Mobile apps, websites &amp; landings, automation &amp; AI agents — from first concept through final release. Pixel-perfect, full-cycle development.">
+  <meta name="twitter:image"       content="https://jnpercorso-card.online/assets/og-banner.jpg">
+  <meta name="twitter:creator"     content="@JNPercorso">
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Andrey Nesterenko",
+    "jobTitle": "Digital Product Developer",
+    "description": "Digital product developer — mobile apps for iOS & Android, websites & landings, automation & AI agents. From concept to release.",
+    "url": "https://jnpercorso-card.online",
+    "email": "jnpercorso@gmail.com",
+    "sameAs": ["https://t.me/JNPercorso"],
+    "knowsAbout": [
+      "iOS Development", "Android Development", "Mobile App Development",
+      "FlutterFlow", "Firebase", "AI Agents", "Process Automation"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    #preloader {
+      position: fixed; inset: 0; z-index: 9999;
+      background: #0a1830;
+      display: flex; align-items: center; justify-content: center;
+      transition: opacity 0.4s ease;
+    }
+    #preloader.fade-out { opacity: 0; pointer-events: none; }
+    .preloader-field {
+      display: flex; align-items: center;
+      padding: 10px 14px;
+      border: 1.5px solid rgba(126, 200, 255, 0.5);
+      border-radius: 4px;
+      width: 220px; height: 42px;
+      font-family: monospace; font-size: 16px;
+      color: rgba(126, 200, 255, 0.9);
+      letter-spacing: 0.05em;
+    }
+    .preloader-cursor {
+      width: 2px; height: 1.1em; flex-shrink: 0; margin-left: 1px;
+      background: rgba(126, 200, 255, 0.9);
+      animation: preloader-blink 1s step-start infinite;
+    }
+    @keyframes preloader-blink {
+      0%, 100% { opacity: 1; }
+      50%       { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="preloader">
+    <div class="preloader-field">
+      <span>JNPercorso</span>
+      <span class="preloader-cursor"></span>
+    </div>
+  </div>
+
+  <canvas id="matrixBg" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-dot"  id="cursorDot"  aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+
+  <!-- ═══ COMPOSITION ═══ -->
+  <main class="bento" id="bento">
+
+    <!-- ROW 1: 01 + 02 -->
+    <div class="bento-row">
+      <article class="tile tile--about tile--clickable" id="tileAbout"
+               role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="tile__inner">
+          <span class="tile__num">001</span>
+          <h2 class="tile__label" data-i18n="about.label">About</h2>
+        </div>
+      </article>
+      <article class="tile tile--portfolio tile--clickable" id="tilePortfolio"
+               role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="tile__inner">
+          <span class="tile__num">002</span>
+          <h2 class="tile__label" data-i18n="portfolio.label">Portfolio</h2>
+        </div>
+      </article>
+    </div>
+
+    <!-- ROW 2: 06 + 007 + 03 -->
+    <div class="bento-row">
+      <article class="tile tile--qr tile--clickable" id="tileQr"
+               role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="tile__inner">
+          <span class="tile__num">006</span>
+          <h2 class="tile__label" data-i18n="qr.label">QR Code</h2>
+        </div>
+      </article>
+      <div class="profile-card" id="tileProfile" role="button" tabindex="0" aria-haspopup="dialog">
+        <span class="tile__num">007</span>
+        <div class="profile__photo-wrap">
+          <img src="assets/miFotoDark.webp"  alt="Andrei Nesterenko" class="profile__photo profile__photo--dark">
+          <img src="assets/miFotoLight.webp" alt="Andrei Nesterenko" class="profile__photo profile__photo--light">
+        </div>
+        <div class="profile__info-col">
+          <p class="profile__eyebrow" data-i18n="hero.label">Mobile App Developer</p>
+          <h1 class="profile__name">
+            <span class="name-first" data-i18n="hero.firstName">Andrey</span>
+            <span class="name-last"  data-i18n="hero.lastName">Nesterenko</span>
+          </h1>
+          <p class="profile__role">
+            <span class="fn-name">mobile_dev</span><span class="fn-parens">()</span>
+          </p>
+          <div class="profile__rule"></div>
+          <p class="profile__slogan" data-i18n="hero.slogan">Turning ideas into digital products</p>
+          <div class="profile__logo-wrap">
+            <span class="jnp-logo">
+              <span class="logo-accent">JNP</span><span class="logo-dim">ercorso</span>
+            </span>
+          </div>
+        </div>
+      </div>
+      <article class="tile tile--contact tile--clickable" id="tileContact"
+               role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="tile__inner">
+          <span class="tile__num">003</span>
+          <h2 class="tile__label" data-i18n="contact.label">Contact</h2>
+        </div>
+      </article>
+    </div>
+
+    <!-- ROW 3: 05 + 04 -->
+    <div class="bento-row">
+      <article class="tile tile--theme tile--clickable" id="tileTheme"
+               role="button" tabindex="0">
+        <div class="tile__inner">
+          <span class="tile__num">005</span>
+          <h2 class="tile__label">
+            <span class="theme-day-group"><span class="theme-word theme-word--day" data-i18n="theme.day">Day</span><span class="theme-sep"> /</span></span>
+            <span class="theme-word theme-word--night" data-i18n="theme.night">Night</span>
+          </h2>
+        </div>
+      </article>
+      <article class="tile tile--lang tile--clickable" id="tileLang"
+               role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="tile__inner">
+          <span class="tile__num">004</span>
+          <h2 class="tile__label" id="langTileLabel">English</h2>
+        </div>
+      </article>
+    </div>
+
+  </main>
+
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="site-footer">
+    <img src="assets/logoZerocoder.webp" alt="Zerocoder" class="footer__logo">
+    <p class="footer__copy" data-i18n="footer.copy">© 2023 Andrey Nesterenko</p>
+  </footer>
+
+
+  <!-- ═══ ABOUT PANEL (объединяет About + Why Choose Me) ═══ -->
+  <div class="panel-overlay" id="panelAbout" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="panel panel--wide">
+      <button class="panel__close" aria-label="Close">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="panel__content">
+        <p class="panel__eyebrow">
+          <span class="tile__num">001</span>
+          <span data-i18n="about.label">About</span>
+        </p>
+        <h2 class="panel__title" data-i18n="about.title">Why choose me</h2>
+        <p class="panel__body" data-i18n="about.text">I turn ideas into mobile products that genuinely impress.</p>
+        <div class="panel__divider"></div>
+        <div class="features-grid">
+          <div class="feature">
+            <span class="feature__num">01</span>
+            <h3 class="feature__title" data-i18n="about.f1.title">Full-Stack</h3>
+            <p class="feature__text"  data-i18n="about.f1.text">Design, development, and publishing — all in one place</p>
+          </div>
+          <div class="feature">
+            <span class="feature__num">02</span>
+            <h3 class="feature__title" data-i18n="about.f2.title">iOS &amp; Android</h3>
+            <p class="feature__text"  data-i18n="about.f2.text">iOS and Android simultaneously, one process</p>
+          </div>
+          <div class="feature">
+            <span class="feature__num">03</span>
+            <h3 class="feature__title" data-i18n="about.f3.title">Modern</h3>
+            <p class="feature__text"  data-i18n="about.f3.text">Current UI trends, smooth animations, dark mode</p>
+          </div>
+          <div class="feature">
+            <span class="feature__num">04</span>
+            <h3 class="feature__title" data-i18n="about.f4.title">Turnkey</h3>
+            <p class="feature__text"  data-i18n="about.f4.text">I deliver a finished, published product — not a prototype</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ═══ PORTFOLIO PANEL ═══ -->
+  <div class="panel-overlay" id="panelPortfolio" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="panel panel--wide">
+      <button class="panel__close" aria-label="Close">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="panel__content">
+        <p class="panel__eyebrow">
+          <span class="tile__num">002</span>
+          <span data-i18n="portfolio.label">Portfolio</span>
+        </p>
+        <h2 class="panel__title" data-i18n="portfolio.title">My Apps</h2>
+        <p class="panel__sub"   data-i18n="portfolio.subtitle">Click a card to learn more</p>
+        <div class="apps-grid" id="appsGrid"></div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ═══ PROFILE PANEL ═══ -->
+  <div class="panel-overlay" id="panelProfile" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="panel panel--scheme">
+      <button class="panel__close" aria-label="Close">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="panel__content">
+        <p class="panel__eyebrow">
+          <span class="tile__num">007</span>
+          <span data-i18n="profile.label">Подход</span>
+        </p>
+        <h2 class="panel__title" data-i18n="profile.title">Как я работаю</h2>
+        <div class="scheme" id="schemeDiagram"></div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ═══ CONTACT PANEL ═══ -->
+  <div class="panel-overlay" id="panelCta" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="panel">
+      <button class="panel__close" aria-label="Close">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="panel__content">
+        <p class="panel__eyebrow">
+          <span class="tile__num">003</span>
+          <span data-i18n="contact.label">Contact</span>
+        </p>
+        <h2 class="panel__title" data-i18n="contact.title">Let's Bring Your Idea to Life!</h2>
+        <p class="panel__body"  data-i18n="contact.text">Ready to discuss your project? Choose any convenient way to reach me.</p>
+        <div class="contact__links" id="ctaContactLinks"></div>
+        <p class="panel__body social-links__label" data-i18n="contact.social">Social Media</p>
+        <div class="social-links" id="ctaSocialLinks"></div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ═══ LANGUAGE PANEL ═══ -->
+  <div class="panel-overlay" id="panelLang" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="panel panel--lang">
+      <button class="panel__close" aria-label="Close">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="panel__content">
+        <p class="panel__eyebrow">
+          <span class="tile__num">004</span>
+          <span data-i18n="lang.label">Language</span>
+        </p>
+        <h2 class="panel__title" data-i18n="lang.title">Choose Language</h2>
+        <div class="lang-panel-grid">
+          <button class="lang-panel-btn lang-btn" data-lang="en">English</button>
+          <button class="lang-panel-btn lang-btn" data-lang="ru">Русский</button>
+          <button class="lang-panel-btn lang-btn" data-lang="es">Español</button>
+          <button class="lang-panel-btn lang-btn" data-lang="fr">Français</button>
+          <button class="lang-panel-btn lang-btn" data-lang="ar">العربية</button>
+          <button class="lang-panel-btn lang-btn" data-lang="zh">中文</button>
+          <button class="lang-panel-btn lang-btn" data-lang="hi">हिन्दी</button>
+          <button class="lang-panel-btn lang-btn" data-lang="ka">ქართული</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ═══ QR CODE PANEL ═══ -->
+  <div class="panel-overlay" id="panelQr" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="panel panel--qr">
+      <button class="panel__close" aria-label="Close">
+        <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="panel__content panel__content--center">
+        <p class="panel__eyebrow">
+          <span class="tile__num">006</span>
+          <span data-i18n="qr.label">QR Code</span>
+        </p>
+        <div class="qr-wrap">
+          <img src="assets/qr-code.svg" alt="QR Code" class="qr-img">
+        </div>
+        <p class="qr-hint" data-i18n="qr.hint">Scan to contact</p>
+        <button class="qr-copy-btn" id="qrCopyBtn" data-i18n="qr.copyLink">Copy Link</button>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="content/apps-config.js"></script>
+  <script src="content/contacts-config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/profile-scheme.js"></script>
+  <script src="js/bg-code.js"></script>
+  <script src="js/bento-rotate.js"></script>
+  <script src="js/bento-connector.js"></script>
+  <script>
+    function hidePreloader() {
+      var el = document.getElementById('preloader');
+      if (!el || el.style.display === 'none') return;
+      el.classList.add('fade-out');
+      setTimeout(function () { el.style.display = 'none'; }, 400);
+    }
+    window.addEventListener('load', hidePreloader);
+    setTimeout(hidePreloader, 3000);
+  </script>
+</body>
+</html>
