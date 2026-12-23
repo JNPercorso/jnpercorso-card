@@ -154,7 +154,7 @@
     '  }',
     '}',
     '',
-    '// url:      jnpercorso-card.online',
+    '// url:      jnpercorso.github.io/jnpercorso-card',
     '// telegram: @jnpercorso',
     '// ready to build your next product.',
     '',

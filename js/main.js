@@ -165,7 +165,7 @@
     if (qrCopyBtn) {
       qrCopyBtn.addEventListener('click', function () {
         ga('qr_copy');
-        var url = 'https://jnpercorso-card.online/?utm_source=card&utm_medium=share';
+        var url = 'https://jnpercorso.github.io/jnpercorso-card/?utm_source=card&utm_medium=share';
         var origText = qrCopyBtn.textContent;
         navigator.clipboard.writeText(url).then(function () {
           qrCopyBtn.textContent = '✓ ' + url;
